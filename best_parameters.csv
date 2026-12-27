@@ -1,0 +1,4 @@
+Model,Best CV F1,Best Parameters
+SVM,0.9810153888265501,"{'model__C': 0.1, 'model__gamma': 'scale', 'model__kernel': 'linear'}"
+KNN,0.9773897261895368,"{'model__n_neighbors': 3, 'model__p': 1, 'model__weights': 'uniform'}"
+Random Forest,0.9719225739935122,"{'max_features': 'log2', 'min_samples_leaf': 1, 'n_estimators': 150}"

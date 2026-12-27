@@ -1,0 +1,1 @@
+Run `python src/train.py` to generate metrics and plots in this folder.\n
